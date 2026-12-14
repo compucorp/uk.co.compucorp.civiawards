@@ -58,7 +58,7 @@ class CRM_CiviAwards_Service_ApplicantManagementCustomGroupDisplayFormatterTest 
    * @param mixed $subTypesListReturn
    *   What to return for the `getCgExtendValues` method.
    *
-   * @return \PHPUnit_Framework_MockObject_MockObject
+   * @return \PHPUnit\Framework\MockObject\MockObject
    *   ApplicantManagementHelper mock object.
    */
   private function getApplicantManagementHelperMock($caseCategoryReturn, $cgExtendReturn, $subTypesListReturn) {

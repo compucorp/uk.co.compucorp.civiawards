@@ -23,7 +23,7 @@ class CRM_CiviAwards_Hook_AclGroup_AllowAccessToPaymentGroupsTest extends BaseHe
     $currentGroups = [];
     $paymentGroupHook->run('', '', CRM_Core_BAO_CustomGroup::getTableName(), $allGroups, $currentGroups);
     $this->assertCount(1, $currentGroups);
-    $this->assertContains($this->getPaymentInformationCustomGroupId(), $currentGroups);
+    $this->assertContainsEquals($this->getPaymentInformationCustomGroupId(), $currentGroups);
   }
 
   /**

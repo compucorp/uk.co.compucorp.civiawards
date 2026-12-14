@@ -220,7 +220,7 @@ class CRM_CiviAwards_Service_ApplicantManagementAwardDetailPostProcessorTest ext
    * @param array $subTypes
    *   Sub type list.
    *
-   * @return \PHPUnit_Framework_MockObject_MockObject
+   * @return \PHPUnit\Framework\MockObject\MockObject
    *   CaseManagementHelper mock object.
    */
   private function getApplicantManagementHelperMock($customGroupReturn, $customGroupMismatchReturn, array $subTypes) {
@@ -261,7 +261,7 @@ class CRM_CiviAwards_Service_ApplicantManagementAwardDetailPostProcessorTest ext
    * @param mixed $customGroupMatchReturn
    *   Optional override for getCaseTypeCustomGroupsWithCategoryMatch.
    *
-   * @return \PHPUnit_Framework_MockObject_MockObject
+   * @return \PHPUnit\Framework\MockObject\MockObject
    *   ApplicantManagementHelper mock object.
    */
   private function getApplicantManagementHelperMockWithCustomSubTypes(

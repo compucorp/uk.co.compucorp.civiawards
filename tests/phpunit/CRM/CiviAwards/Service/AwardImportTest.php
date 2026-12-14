@@ -84,8 +84,8 @@ class CRM_CiviAwards_Service_AwardImportTest extends BaseHeadlessTest {
     $this->assertCaseTypeInformation($params, $awardCaseType);
     $this->assertDetailsInformation($params, $awardDetail);
     $this->assertCount(2, $awardDetail['award_manager']);
-    $this->assertContains($contactIdOne, $awardDetail['award_manager']);
-    $this->assertContains($contactIdTwo, $awardDetail['award_manager']);
+    $this->assertContainsEquals($contactIdOne, $awardDetail['award_manager']);
+    $this->assertContainsEquals($contactIdTwo, $awardDetail['award_manager']);
   }
 
   /**
