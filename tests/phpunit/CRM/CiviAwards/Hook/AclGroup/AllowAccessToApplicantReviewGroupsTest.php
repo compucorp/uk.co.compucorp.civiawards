@@ -23,7 +23,7 @@ class CRM_CiviAwards_Hook_AclGroup_AllowAccessToApplicantReviewGroupsTest extend
     $currentGroups = [];
     $applicantReviewHook->run('', '', CRM_Core_BAO_CustomGroup::getTableName(), $allGroups, $currentGroups);
     $this->assertCount(1, $currentGroups);
-    $this->assertContains($this->getApplicantReviewCustomGroupId(), $currentGroups);
+    $this->assertContainsEquals($this->getApplicantReviewCustomGroupId(), $currentGroups);
   }
 
   /**

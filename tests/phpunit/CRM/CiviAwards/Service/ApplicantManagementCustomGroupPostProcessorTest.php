@@ -43,7 +43,7 @@ class CRM_CiviAwards_Service_ApplicantManagementCustomGroupPostProcessorTest ext
    * @param mixed $toReturn
    *   What to return for the getCaseTypesForSubType method.
    *
-   * @return \PHPUnit_Framework_MockObject_MockObject
+   * @return \PHPUnit\Framework\MockObject\MockObject
    *   ApplicantManagementHelper mock object.
    */
   private function getApplicantManagementHelperMock($toReturn) {
@@ -64,7 +64,7 @@ class CRM_CiviAwards_Service_ApplicantManagementCustomGroupPostProcessorTest ext
   private function getCustomGroupObject() {
     $customGroup = new CustomGroup();
     $customGroup->extends = 'awards';
-    $customGroup->title = 'Group' . uniqid();
+    $customGroup->title = $customGroup->name = 'Group' . uniqid();
 
     return $customGroup;
   }

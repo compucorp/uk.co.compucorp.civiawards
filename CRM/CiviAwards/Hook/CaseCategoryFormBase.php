@@ -24,8 +24,8 @@ class CRM_CiviAwards_Hook_CaseCategoryFormBase {
    *   True if the hook class should run.
    */
   protected function shouldRun(CRM_Core_Form $form, $formName) {
-    $optionGroupName = $form->getVar('_gName');
-    return $formName == CRM_Admin_Form_Options::class && $optionGroupName == 'case_type_categories';
+    return $formName == CRM_Admin_Form_Options::class
+      && $form->getVar('_gName') == 'case_type_categories';
   }
 
 }

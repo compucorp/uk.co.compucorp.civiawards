@@ -182,7 +182,7 @@ class CRM_CiviAwards_Service_ApplicantManagementAwardDetailPostProcessorTest ext
    */
   private function createCustomGroup($entityColumnValues) {
     $cusGroup = new CRM_Core_BAO_CustomGroup();
-    $cusGroup->title = 'Group' . uniqid();
+    $cusGroup->title = $cusGroup->name = 'Group' . uniqid();
     $cusGroup->extends = 'awards';
     $entityColValue = is_null($entityColumnValues) ? 'null' : CRM_Core_DAO::VALUE_SEPARATOR . implode(CRM_Core_DAO::VALUE_SEPARATOR, $entityColumnValues) . CRM_Core_DAO::VALUE_SEPARATOR;
     $cusGroup->extends_entity_column_value = $entityColValue;
@@ -220,7 +220,7 @@ class CRM_CiviAwards_Service_ApplicantManagementAwardDetailPostProcessorTest ext
    * @param array $subTypes
    *   Sub type list.
    *
-   * @return \PHPUnit_Framework_MockObject_MockObject
+   * @return \PHPUnit\Framework\MockObject\MockObject
    *   CaseManagementHelper mock object.
    */
   private function getApplicantManagementHelperMock($customGroupReturn, $customGroupMismatchReturn, array $subTypes) {
@@ -261,7 +261,7 @@ class CRM_CiviAwards_Service_ApplicantManagementAwardDetailPostProcessorTest ext
    * @param mixed $customGroupMatchReturn
    *   Optional override for getCaseTypeCustomGroupsWithCategoryMatch.
    *
-   * @return \PHPUnit_Framework_MockObject_MockObject
+   * @return \PHPUnit\Framework\MockObject\MockObject
    *   ApplicantManagementHelper mock object.
    */
   private function getApplicantManagementHelperMockWithCustomSubTypes(

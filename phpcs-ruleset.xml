@@ -17,5 +17,6 @@
         <exclude-pattern>CRM/CiviAwards/DAO/*</exclude-pattern>
         <exclude-pattern>civiawards.civix.php</exclude-pattern>
         <exclude-pattern>CRM/CiviAwards/Upgrader/Base.php</exclude-pattern>
+        <exclude-pattern>tests/phpunit/bootstrap.php</exclude-pattern>
     </rule>
 </ruleset>

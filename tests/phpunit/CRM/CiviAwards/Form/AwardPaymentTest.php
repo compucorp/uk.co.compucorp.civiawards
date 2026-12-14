@@ -36,7 +36,7 @@ class CRM_CiviAwards_Form_AwardPaymentTest extends BaseHeadlessTest {
   /**
    * Set up data.
    */
-  public function setUp() {
+  public function setUp(): void {
     $this->activityContact = CRM_CiviAwards_Test_Fabricator_Contact::fabricate()['id'];
     $this->setActivityStatuses();
     $this->setActivityCase();

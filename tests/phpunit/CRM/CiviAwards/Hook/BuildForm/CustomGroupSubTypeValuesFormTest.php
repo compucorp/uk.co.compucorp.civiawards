@@ -71,7 +71,7 @@ class CRM_CiviAwards_Hook_BuildForm_CustomGroupSubTypeValuesFormTest extends Bas
    * @param array $defaults
    *   The _defaults array the form should report.
    *
-   * @return \PHPUnit_Framework_MockObject_MockObject
+   * @return \PHPUnit\Framework\MockObject\MockObject
    *   A form mock suitable for passing to civiawards_civicrm_buildForm.
    */
   private function getCustomGroupFormMock(array $defaults) {

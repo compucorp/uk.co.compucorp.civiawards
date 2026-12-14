@@ -82,7 +82,7 @@ class CRM_CiviAwards_Form_AwardReviewTest extends BaseHeadlessTest {
   /**
    * Deletes the review fields, so later test classes do not see them.
    */
-  public static function tearDownAfterClass() {
+  public static function tearDownAfterClass(): void {
     $customGroupId = self::getReviewFieldsGroupId();
 
     if ($customGroupId) {
@@ -127,7 +127,7 @@ class CRM_CiviAwards_Form_AwardReviewTest extends BaseHeadlessTest {
   /**
    * Sets up an award application using the Number and Text review fields.
    */
-  public function setUp() {
+  public function setUp(): void {
     $this->reviewerId = ContactFabricator::fabricate()['id'];
     $this->registerCurrentLoggedInContactInSession($this->reviewerId);
     $this->numberFieldId = $this->getCustomFieldId(self::NUMBER_FIELD_NAME);
@@ -138,7 +138,7 @@ class CRM_CiviAwards_Form_AwardReviewTest extends BaseHeadlessTest {
   /**
    * Restores the default number format and logs the reviewer out.
    */
-  public function tearDown() {
+  public function tearDown(): void {
     $this->setNumberFormat(',', '.');
     $this->unregisterCurrentLoggedInContactFromSession();
   }
