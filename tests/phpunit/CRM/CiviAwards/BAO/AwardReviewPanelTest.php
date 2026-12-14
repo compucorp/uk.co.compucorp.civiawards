@@ -19,7 +19,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('Contact Settings: One of the values of exclude_groups is not in a valid format');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -35,7 +35,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('Contact Settings: exclude_groups should be an array');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -51,7 +51,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('Contact Settings: One of the values of include_groups is not in a valid format');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -67,7 +67,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('Contact Settings: include_groups should be an array');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -89,7 +89,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('relationship: One of the values of contact_id is not in a valid format');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -111,7 +111,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('relationship: contact_id should be an array');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -133,7 +133,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('relationship: relationship_type_id is not in a valid format');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -156,7 +156,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('relationship: is_a_to_b is not in a valid format');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -173,7 +173,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('Visibility Settings: One of the values of application_tags is not in a valid format');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -190,7 +190,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('Visibility Settings: One of the values of application_status is not in a valid format');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -206,7 +206,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('Visibility Settings: anonymize_application is required');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -224,7 +224,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('Visibility Settings: restricted_application_status is required');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -263,7 +263,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('Visibility Settings: is_application_status_restricted is required');
 
     AwardReviewPanelFabricator::fabricate($params);
@@ -282,7 +282,7 @@ class CRM_CiviAwards_BAO_AwardReviewPanelTest extends BaseHeadlessTest {
       ],
     ];
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('Visibility Settings: One of the values of restricted_application_status is not in a valid format');
 
     AwardReviewPanelFabricator::fabricate($params);

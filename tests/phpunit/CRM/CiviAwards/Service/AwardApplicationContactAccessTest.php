@@ -22,7 +22,7 @@ class CRM_CiviAwards_Service_AwardApplicationContactAccessTest extends BaseHeadl
     $awardPanelContact = new AwardPanelContact();
     $applicationContactAccess = new ApplicationContactAccess($awardPanelContact);
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('No award panels available for this award type');
     $applicationContactAccess->get($contactId, $caseType['id'], $awardPanelContact);
   }
@@ -57,7 +57,7 @@ class CRM_CiviAwards_Service_AwardApplicationContactAccessTest extends BaseHeadl
       $awardPanel[] = AwardReviewPanelFabricator::fabricate($param);
     }
 
-    $this->expectException('Exception');
+    $this->expectException(Exception::class);
     $this->expectExceptionMessage('This contact does not have any access to the panels on this Award');
     $applicationContactAccess->get($contactId, $caseType['id'], $awardPanelContact);
   }
