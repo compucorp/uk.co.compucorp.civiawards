@@ -64,7 +64,7 @@ class CRM_CiviAwards_Service_ApplicantManagementCustomGroupPostProcessorTest ext
   private function getCustomGroupObject() {
     $customGroup = new CustomGroup();
     $customGroup->extends = 'awards';
-    $customGroup->title = 'Group' . uniqid();
+    $customGroup->title = $customGroup->name = 'Group' . uniqid();
 
     return $customGroup;
   }
